@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "jobs": {
+  "j52924408808": {
+   "id": "j52924408808",
+   "title": "弹幕抓取",
+   "mode": "history",
+   "status": "login",
+   "message": "等待扫码登录",
+   "qr": "https://passport.bilibili.com/x/passport-tv-login/h5/qrcode/auth?auth_code=3c99386aa5fe2024ea6f04f4d5442711",
+   "qrExpiresAt": 1798702653999,
+   "lastRun": 52924408808,
+   "items": 0,
+   "danmaku": 0,
+   "deleted": 0,
+   "createdAt": 1798702478198,
+   "updatedAt": 1798702479159
+  }
+ }
+}
