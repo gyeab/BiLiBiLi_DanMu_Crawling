@@ -3,15 +3,17 @@
  "jobs": {
   "j52924408808": {
    "id": "j52924408808",
-   "title": "弹幕抓取",
+   "title": "哈利·波特与密室 (21P)",
    "mode": "history",
-   "status": "running",
+   "status": "done",
+   "message": "历史弹幕已全部爬完",
+   "stateRun": 52924408808,
    "lastRun": 52924408808,
-   "items": 0,
-   "danmaku": 0,
+   "items": 21,
+   "danmaku": 625910,
    "deleted": 0,
    "createdAt": 1798702478198,
-   "updatedAt": 1798702524761
+   "updatedAt": 1798703362088
   }
  }
 }
